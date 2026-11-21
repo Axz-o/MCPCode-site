@@ -11,6 +11,7 @@ const footerGroups = [
       { label: "Overview", href: "/" },
       { label: "Workflow", href: "/#workflow" },
       { label: "Download", href: "/#download" },
+      { label: "Changelog", href: "/changelog/" },
       { label: "News & releases", href: "/news/" },
     ],
   },
