@@ -3,3 +3,4 @@
 - [3] docs: note mobile navigation check
 - [4] docs: log download button release check
 - [5] docs: record changelog route check
+- [6] docs: note redirect rules verification
