@@ -6,3 +6,4 @@
 - [6] docs: note redirect rules verification
 - [7] docs: log dark theme contrast check
 - [8] docs: record footer links verification
+- [9] docs: note static asset cache check
