@@ -1,1 +1,2 @@
 ﻿- [1] docs: initialize site sync log
+- [2] docs: record hero layout verification
