@@ -8,3 +8,4 @@
 - [8] docs: record footer links verification
 - [9] docs: note static asset cache check
 - [10] docs: log SEO metadata verification
+- [11] docs: record responsive grid check
