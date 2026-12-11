@@ -1,3 +1,4 @@
 ﻿- [1] docs: initialize site sync log
 - [2] docs: record hero layout verification
 - [3] docs: note mobile navigation check
+- [4] docs: log download button release check
