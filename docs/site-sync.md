@@ -2,3 +2,4 @@
 - [2] docs: record hero layout verification
 - [3] docs: note mobile navigation check
 - [4] docs: log download button release check
+- [5] docs: record changelog route check
