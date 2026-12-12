@@ -15,3 +15,4 @@
 - Pair sync entry #14
 - Pair sync entry #15
 - Pair sync entry #16
+- Pair sync entry #17
