@@ -6,12 +6,23 @@ Built with Next.js (static export), Tailwind CSS, Motion, and Supabase Auth/RLS,
 
 ## Local development
 
-```bash
+`ash
 npm install
 npm run dev
-```
+`
 
-Open `http://localhost:3000`.
+Open http://localhost:3000.
+
+### Available scripts
+
+- 
+pm run dev — start the Next.js development server
+- 
+pm run build — create the production build
+- 
+pm run start — serve the built app locally
+- 
+pm run lint — run ESLint checks
 
 ## Static build
 
