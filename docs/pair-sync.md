@@ -1,2 +1,3 @@
 # Pair Sync Log
 - Pair sync entry #1
+- Pair sync entry #2
