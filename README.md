@@ -4,6 +4,11 @@ Product website, setup guides, release news, and private `/admin/` download stat
 
 Built with Next.js (static export), Tailwind CSS, Motion, and Supabase Auth/RLS, deployed to GitHub Pages.
 
+## Prerequisites
+
+- Node.js 20+
+- npm
+
 ## Local development
 
 `ash
