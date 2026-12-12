@@ -82,6 +82,11 @@ The workflow [`.github/workflows/collect-release-stats.yml`](.github/workflows/c
 
 *(Optionally, you can deploy [`supabase/functions/collect-release-stats/index.ts`](supabase/functions/collect-release-stats/index.ts) as a Supabase Edge Function.)*
 
+## Build environment variables
+
+- `NEXT_PUBLIC_BASE_PATH` — optional subpath prefix for GitHub Pages
+- `NEXT_PUBLIC_SITE_URL` — canonical site URL used during static export
+
 ## Project structure
 
 - src/ — Next.js App Router pages, components, and utilities
