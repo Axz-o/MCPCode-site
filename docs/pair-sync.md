@@ -25,3 +25,4 @@
 - Pair sync entry #24
 - Pair sync entry #25
 - Pair sync entry #26
+- Pair sync entry #27
