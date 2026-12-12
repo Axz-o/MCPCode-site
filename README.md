@@ -77,6 +77,15 @@ The workflow [`.github/workflows/collect-release-stats.yml`](.github/workflows/c
 
 *(Optionally, you can deploy [`supabase/functions/collect-release-stats/index.ts`](supabase/functions/collect-release-stats/index.ts) as a Supabase Edge Function.)*
 
+## Project structure
+
+- src/ — Next.js App Router pages, components, and utilities
+- content/ — Markdown guides and release news posts
+- public/ — static assets and guide screenshots
+- edirects/ — GitHub Pages redirect pages
+- supabase/ — SQL migrations, seed script, and Edge Function
+- 	ests/ — automated site tests
+
 ## License
 
 MIT
