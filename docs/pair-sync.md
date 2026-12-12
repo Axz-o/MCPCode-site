@@ -45,3 +45,4 @@
 - Pair sync entry #44
 - Pair sync entry #45
 - Pair sync entry #46
+- Pair sync entry #47
