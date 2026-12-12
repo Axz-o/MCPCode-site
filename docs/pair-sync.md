@@ -22,3 +22,4 @@
 - Pair sync entry #21
 - Pair sync entry #22
 - Pair sync entry #23
+- Pair sync entry #24
