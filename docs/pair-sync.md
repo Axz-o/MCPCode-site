@@ -4,3 +4,4 @@
 - Pair sync entry #3
 - Pair sync entry #4
 - Pair sync entry #5
+- Pair sync entry #6
