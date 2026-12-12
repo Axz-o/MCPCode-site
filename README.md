@@ -96,6 +96,13 @@ The workflow [`.github/workflows/collect-release-stats.yml`](.github/workflows/c
 - supabase/ — SQL migrations, seed script, and Edge Function
 - 	ests/ — automated site tests
 
+## Documentation
+
+- [Deployment checklist](docs/deployment.md)
+- [Content authoring](docs/content-authoring.md)
+- [Admin troubleshooting](docs/admin-troubleshooting.md)
+- [Redirect helpers](docs/redirects.md)
+
 ## License
 
 MIT
