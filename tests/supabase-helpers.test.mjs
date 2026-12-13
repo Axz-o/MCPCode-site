@@ -18,3 +18,10 @@ test("decodeJwtClaims decodes valid base64url JWT payload", () => {
   assert.equal(claims.sub, "user-1");
   assert.equal(claims.aal, "aal2");
 });
+
+test("hasAuthMethod detects matching AMR entry", () => {
+  const claims = { amr: [{ method: "password" }, { method: "totp" }] };
+  assert.equal(hasAuthMethod(claims, "totp"), true);
+  assert.equal(hasAuthMethod(claims, "webauthn"), false);
+  assert.equal(hasAuthMethod({}, "password"), false);
+});
