@@ -8,6 +8,7 @@ const supabasePublishableKey =
 
 let cachedClient: SupabaseClient | null = null;
 
+/** Return true when both public Supabase URL and publishable key are set. */
 export function isSupabaseConfigured(): boolean {
   return Boolean(supabaseUrl && supabasePublishableKey);
 }
