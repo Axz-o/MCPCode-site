@@ -729,3 +729,4 @@
 - [gold-b5-81] docs: site sync batch 5 #81
 - [gold-b5-82] docs: site sync batch 5 #82
 - [gold-b5-83] docs: site sync batch 5 #83
+- [gold-b5-84] docs: site sync batch 5 #84
