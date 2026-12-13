@@ -17,6 +17,7 @@ export interface GuideMeta {
   badge?: string;
 }
 
+/** Parsed guide metadata paired with rendered HTML content. */
 export interface GuideDoc extends GuideMeta {
   html: string;
 }
