@@ -389,3 +389,4 @@
 - [gold-b3-41] docs: site sync batch 3 #41
 - [gold-b3-42] docs: site sync batch 3 #42
 - [gold-b3-43] docs: site sync batch 3 #43
+- [gold-b3-44] docs: site sync batch 3 #44
