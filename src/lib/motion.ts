@@ -14,6 +14,7 @@ export const motionTiming = {
 /** Exponential deceleration cubic-bezier curve for smooth UI motion. */
 export const motionEase = [0.16, 1, 0.3, 1] as const // HorizonX / Apple style exponential decel
 
+/** Reusable Framer Motion spring physics configurations. */
 export const springs = {
   snappy: { type: "spring" as const, stiffness: 420, damping: 35, mass: 0.8 },
   gentle: { type: "spring" as const, stiffness: 280, damping: 32, mass: 0.9 },
