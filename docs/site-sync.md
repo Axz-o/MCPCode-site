@@ -255,3 +255,4 @@
 - [gold-b2-57] docs: site sync batch 2 #57
 - [gold-b2-58] docs: site sync batch 2 #58
 - [gold-b2-59] docs: site sync batch 2 #59
+- [gold-b2-60] docs: site sync batch 2 #60
