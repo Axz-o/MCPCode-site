@@ -12,3 +12,4 @@
 - [12] docs: finalize site sync log
 - [silver-1] docs: site sync checkpoint #1
 - [silver-2] docs: site sync checkpoint #2
+- [silver-3] docs: site sync checkpoint #3
