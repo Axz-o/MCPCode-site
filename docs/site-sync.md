@@ -839,3 +839,4 @@
 - [gold-b6-41] docs: site sync batch 6 #41
 - [gold-b6-42] docs: site sync batch 6 #42
 - [gold-b6-43] docs: site sync batch 6 #43
+- [gold-b6-44] docs: site sync batch 6 #44
