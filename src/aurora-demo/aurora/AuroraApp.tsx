@@ -19,7 +19,7 @@ import { AuroraTooltipLayer } from './AuroraTooltip'
 import { OnboardingFlow } from './OnboardingFlow'
 import { ProjectContextMenu, type ProjectMenuState } from './ProjectContextMenu'
 import {
-  hasSavedProfile, loadLocalProfile, loadOnboardingState, profileInitials,
+  loadLocalProfile, loadOnboardingState, profileInitials,
   saveLocalProfile, saveOnboardingState, type LocalProfile
 } from './profile'
 import {
