@@ -11,6 +11,7 @@ export const motionTiming = {
   heroText: 0.7,
 } as const
 
+/** Exponential deceleration cubic-bezier curve for smooth UI motion. */
 export const motionEase = [0.16, 1, 0.3, 1] as const // HorizonX / Apple style exponential decel
 
 export const springs = {
