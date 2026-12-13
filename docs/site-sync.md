@@ -380,3 +380,4 @@
 - [gold-b3-32] docs: site sync batch 3 #32
 - [gold-b3-33] docs: site sync batch 3 #33
 - [gold-b3-34] docs: site sync batch 3 #34
+- [gold-b3-35] docs: site sync batch 3 #35
