@@ -22,6 +22,7 @@ export const springs = {
   pill: { type: "spring" as const, stiffness: 500, damping: 38, mass: 0.7 },
 }
 
+/** Create container variants that stagger child entrance animations. */
 export const staggerContainer = (staggerChildren = 0.08, delayChildren = 0) => ({
   hidden: { opacity: 0 },
   visible: {
