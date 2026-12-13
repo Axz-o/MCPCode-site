@@ -12,3 +12,9 @@ test("withBasePath normalizes relative paths with leading slash", () => {
   assert.equal(withBasePath("guides"), `${SITE_CONFIG.basePath}/guides`);
   assert.equal(withBasePath("/guides"), `${SITE_CONFIG.basePath}/guides`);
 });
+
+test("absoluteUrl joins siteUrl and normalized path", () => {
+  const base = SITE_CONFIG.siteUrl.replace(/\/+$/, "");
+  assert.equal(absoluteUrl("news"), `${base}/news`);
+  assert.equal(absoluteUrl("/news"), `${base}/news`);
+});
