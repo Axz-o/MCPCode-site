@@ -127,3 +127,4 @@
 - [gold-b1-79] docs: site sync batch 1 #79
 - [gold-b1-80] docs: site sync batch 1 #80
 - [gold-b1-81] docs: site sync batch 1 #81
+- [gold-b1-82] docs: site sync batch 1 #82
