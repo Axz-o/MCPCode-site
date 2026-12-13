@@ -817,3 +817,4 @@
 - [gold-b6-19] docs: site sync batch 6 #19
 - [gold-b6-20] docs: site sync batch 6 #20
 - [gold-b6-21] docs: site sync batch 6 #21
+- [gold-b6-22] docs: site sync batch 6 #22
