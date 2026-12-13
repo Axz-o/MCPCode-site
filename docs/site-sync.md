@@ -405,3 +405,4 @@
 - [gold-b3-57] docs: site sync batch 3 #57
 - [gold-b3-58] docs: site sync batch 3 #58
 - [gold-b3-59] docs: site sync batch 3 #59
+- [gold-b3-60] docs: site sync batch 3 #60
