@@ -910,3 +910,4 @@
 - [gold-b6-112] docs: site sync batch 6 #112
 - [gold-b6-113] docs: site sync batch 6 #113
 - [gold-b6-114] docs: site sync batch 6 #114
+- [gold-b6-115] docs: site sync batch 6 #115
