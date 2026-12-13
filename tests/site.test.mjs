@@ -7,3 +7,8 @@ test("withBasePath preserves empty string and external URLs", () => {
   assert.equal(withBasePath("https://example.com/a"), "https://example.com/a");
   assert.equal(withBasePath("http://example.com/b"), "http://example.com/b");
 });
+
+test("withBasePath normalizes relative paths with leading slash", () => {
+  assert.equal(withBasePath("guides"), `${SITE_CONFIG.basePath}/guides`);
+  assert.equal(withBasePath("/guides"), `${SITE_CONFIG.basePath}/guides`);
+});
