@@ -22,6 +22,7 @@ export function withBasePath(path: string): string {
   return `${SITE_CONFIG.basePath}${normalized}`;
 }
 
+/** Build a canonical absolute URL from a site-relative path. */
 export function absoluteUrl(path: string): string {
   const base = SITE_CONFIG.siteUrl.replace(/\/+$/, "");
   const normalized = path.startsWith("/") ? path : `/${path}`;
