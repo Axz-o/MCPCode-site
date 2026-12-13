@@ -17,6 +17,7 @@ export interface VersionStats {
   assets: { name: string; ext: ".exe" | ".msi"; downloads: number }[];
 }
 
+/** Daily time-series point including day-over-day download delta. */
 export interface DailyStatPoint {
   date: string;
   total: number;
