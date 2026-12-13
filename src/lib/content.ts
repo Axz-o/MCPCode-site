@@ -32,6 +32,7 @@ export interface NewsMeta {
   tag?: string;
 }
 
+/** Parsed news metadata paired with rendered HTML content. */
 export interface NewsDoc extends NewsMeta {
   html: string;
 }
