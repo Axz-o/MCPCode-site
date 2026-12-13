@@ -18,3 +18,4 @@
 - [silver-6] docs: site sync checkpoint #6
 - [silver-7] docs: site sync checkpoint #7
 - [silver-8] docs: site sync checkpoint #8
+- [silver-9] docs: site sync checkpoint #9
