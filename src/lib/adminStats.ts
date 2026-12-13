@@ -26,6 +26,7 @@ export interface DailyStatPoint {
   delta: number | null;
 }
 
+/** Top-level summary metrics rendered in the private admin dashboard. */
 export interface ReleaseStatsSummary {
   latestDate: string | null;
   lastFetchedAt: string | null;
