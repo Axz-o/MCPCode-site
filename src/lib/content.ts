@@ -111,6 +111,7 @@ export function getAllNews(): NewsMeta[] {
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
 }
 
+/** Read and render a single news post by slug, or return null if missing. */
 export function getNewsBySlug(slug: string): NewsDoc | null {
   const filePath = path.join(CONTENT_ROOT, "news", `${slug}.md`);
   if (!fs.existsSync(filePath)) return null;
