@@ -3,6 +3,7 @@
  * Inspired by desktop Liquid UI 2.0 & HorizonX physical spring choreography
  */
 
+/** Standard duration presets (in seconds) for UI transitions. */
 export const motionTiming = {
   quick: 0.16,
   standard: 0.28,
