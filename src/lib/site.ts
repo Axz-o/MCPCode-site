@@ -14,6 +14,7 @@ export const SITE_CONFIG = {
   guidesAppUrl: "https://axz-o.github.io/MCPCode-site/guides/",
 } as const;
 
+/** Prefix a root-relative path with the configured GitHub Pages basePath. */
 export function withBasePath(path: string): string {
   if (!path) return path;
   if (/^https?:\/\//i.test(path)) return path;
