@@ -92,6 +92,7 @@ export function getGuideBySlug(slug: string): GuideDoc | null {
   };
 }
 
+/** Load and sort all news posts newest-first from `content/news`. */
 export function getAllNews(): NewsMeta[] {
   return readCollectionFiles("news")
     .map((filePath) => {
