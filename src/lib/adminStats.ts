@@ -37,6 +37,7 @@ export interface ReleaseStatsSummary {
   dailySeries: DailyStatPoint[];
 }
 
+/** Aggregate raw snapshot rows into totals, per-version stats, and daily deltas. */
 export function computeReleaseSummary(
   rows: ReleaseSnapshotRow[]
 ): ReleaseStatsSummary {
