@@ -1,3 +1,4 @@
+/** Single daily download snapshot row stored in Supabase. */
 export interface ReleaseSnapshotRow {
   snapshot_date: string;
   release_tag: string;
