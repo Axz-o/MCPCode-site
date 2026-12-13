@@ -54,6 +54,7 @@ function readCollectionFiles(folder: "guides" | "news"): string[] {
     .map((file) => path.join(dir, file));
 }
 
+/** Load and sort all guide metadata entries from `content/guides`. */
 export function getAllGuides(): GuideMeta[] {
   return readCollectionFiles("guides")
     .map((filePath) => {
