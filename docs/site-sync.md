@@ -81,3 +81,4 @@
 - [gold-b1-33] docs: site sync batch 1 #33
 - [gold-b1-34] docs: site sync batch 1 #34
 - [gold-b1-35] docs: site sync batch 1 #35
+- [gold-b1-36] docs: site sync batch 1 #36
