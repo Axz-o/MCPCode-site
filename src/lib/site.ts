@@ -1,3 +1,4 @@
+/** Global site metadata, release links, and deployment path configuration. */
 export const SITE_CONFIG = {
   name: "MCP Code",
   version: "0.1.0",
