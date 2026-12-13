@@ -453,3 +453,4 @@
 - [gold-b3-105] docs: site sync batch 3 #105
 - [gold-b3-106] docs: site sync batch 3 #106
 - [gold-b3-107] docs: site sync batch 3 #107
+- [gold-b3-108] docs: site sync batch 3 #108
