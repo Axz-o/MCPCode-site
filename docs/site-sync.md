@@ -533,3 +533,4 @@
 - [gold-b4-35] docs: site sync batch 4 #35
 - [gold-b4-36] docs: site sync batch 4 #36
 - [gold-b4-37] docs: site sync batch 4 #37
+- [gold-b4-38] docs: site sync batch 4 #38
