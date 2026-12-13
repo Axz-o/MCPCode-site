@@ -8,6 +8,7 @@ export interface ReleaseSnapshotRow {
   fetched_at: string;
 }
 
+/** Aggregated download counts grouped by release tag and installer type. */
 export interface VersionStats {
   tag: string;
   total: number;
