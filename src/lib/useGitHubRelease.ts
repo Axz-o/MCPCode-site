@@ -32,6 +32,7 @@ function chooseRelease(value: unknown): GitHubRelease | null {
   return candidates[0] ?? null;
 }
 
+/** Format a byte count into a human-readable megabyte string. */
 export function formatBytes(bytes: number | null): string | null {
   return bytes && bytes > 0 ? `${(bytes / (1024 * 1024)).toFixed(1)} MB` : null;
 }
