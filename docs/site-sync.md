@@ -318,3 +318,4 @@
 - [gold-b2-120] docs: site sync batch 2 #120
 - [gold-b2-121] docs: site sync batch 2 #121
 - [gold-b2-122] docs: site sync batch 2 #122
+- [gold-b2-123] docs: site sync batch 2 #123
