@@ -6,3 +6,8 @@ test("decodeJwtClaims returns empty object for undefined or empty token", () => 
   assert.deepEqual(decodeJwtClaims(undefined), {});
   assert.deepEqual(decodeJwtClaims(""), {});
 });
+
+test("decodeJwtClaims returns empty object for malformed tokens", () => {
+  assert.deepEqual(decodeJwtClaims("not-a-jwt"), {});
+  assert.deepEqual(decodeJwtClaims("header.!!!invalid!!!.sig"), {});
+});
