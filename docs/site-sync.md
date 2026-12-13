@@ -175,3 +175,4 @@
 - [gold-b1-127] docs: site sync batch 1 #127
 - [gold-b1-128] docs: site sync batch 1 #128
 - [gold-b1-129] docs: site sync batch 1 #129
+- [gold-b1-130] docs: site sync batch 1 #130
