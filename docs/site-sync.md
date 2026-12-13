@@ -799,3 +799,4 @@
 - [gold-b6-1] docs: site sync batch 6 #1
 - [gold-b6-2] docs: site sync batch 6 #2
 - [gold-b6-3] docs: site sync batch 6 #3
+- [gold-b6-4] docs: site sync batch 6 #4
