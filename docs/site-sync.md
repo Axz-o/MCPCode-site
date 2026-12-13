@@ -26,3 +26,4 @@
 - [silver-14] docs: site sync checkpoint #14
 - [silver-15] docs: site sync checkpoint #15
 - [silver-16] docs: site sync checkpoint #16
+- [silver-17] docs: site sync checkpoint #17
