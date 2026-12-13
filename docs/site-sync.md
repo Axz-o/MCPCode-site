@@ -49,3 +49,4 @@
 - [gold-b1-1] docs: site sync batch 1 #1
 - [gold-b1-2] docs: site sync batch 1 #2
 - [gold-b1-3] docs: site sync batch 1 #3
+- [gold-b1-4] docs: site sync batch 1 #4
