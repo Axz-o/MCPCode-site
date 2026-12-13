@@ -6,6 +6,7 @@ import { withBasePath } from "./site";
 
 const CONTENT_ROOT = path.join(process.cwd(), "content");
 
+/** Frontmatter metadata for a guide markdown document. */
 export interface GuideMeta {
   slug: string;
   title: string;
