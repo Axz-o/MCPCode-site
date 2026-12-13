@@ -198,3 +198,4 @@
 - [gold-b1-150] docs: site sync batch 1 #150
 - [gold-b2-1] docs: site sync batch 2 #1
 - [gold-b2-2] docs: site sync batch 2 #2
+- [gold-b2-3] docs: site sync batch 2 #3
