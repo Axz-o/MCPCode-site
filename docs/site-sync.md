@@ -801,3 +801,4 @@
 - [gold-b6-3] docs: site sync batch 6 #3
 - [gold-b6-4] docs: site sync batch 6 #4
 - [gold-b6-5] docs: site sync batch 6 #5
+- [gold-b6-6] docs: site sync batch 6 #6
