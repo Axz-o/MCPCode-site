@@ -861,3 +861,4 @@
 - [gold-b6-63] docs: site sync batch 6 #63
 - [gold-b6-64] docs: site sync batch 6 #64
 - [gold-b6-65] docs: site sync batch 6 #65
+- [gold-b6-66] docs: site sync batch 6 #66
