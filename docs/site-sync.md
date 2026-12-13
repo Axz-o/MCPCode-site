@@ -90,3 +90,4 @@
 - [gold-b1-42] docs: site sync batch 1 #42
 - [gold-b1-43] docs: site sync batch 1 #43
 - [gold-b1-44] docs: site sync batch 1 #44
+- [gold-b1-45] docs: site sync batch 1 #45
