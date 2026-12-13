@@ -724,3 +724,4 @@
 - [gold-b5-76] docs: site sync batch 5 #76
 - [gold-b5-77] docs: site sync batch 5 #77
 - [gold-b5-78] docs: site sync batch 5 #78
+- [gold-b5-79] docs: site sync batch 5 #79
