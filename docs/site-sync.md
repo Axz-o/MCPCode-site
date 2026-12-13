@@ -601,3 +601,4 @@
 - [gold-b4-103] docs: site sync batch 4 #103
 - [gold-b4-104] docs: site sync batch 4 #104
 - [gold-b4-105] docs: site sync batch 4 #105
+- [gold-b4-106] docs: site sync batch 4 #106
