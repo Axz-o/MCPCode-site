@@ -35,6 +35,7 @@ export interface DecodedJwtClaims {
   amr?: { method?: string; timestamp?: number }[];
 }
 
+/** Decode the base64url payload of a JWT without throwing on invalid tokens. */
 export function decodeJwtClaims(accessToken: string | undefined): DecodedJwtClaims {
   if (!accessToken) return {};
   try {
