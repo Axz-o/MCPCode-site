@@ -377,3 +377,4 @@
 - [gold-b3-29] docs: site sync batch 3 #29
 - [gold-b3-30] docs: site sync batch 3 #30
 - [gold-b3-31] docs: site sync batch 3 #31
+- [gold-b3-32] docs: site sync batch 3 #32
