@@ -22,6 +22,7 @@ export interface GuideDoc extends GuideMeta {
   html: string;
 }
 
+/** Frontmatter metadata for a release news post. */
 export interface NewsMeta {
   slug: string;
   title: string;
