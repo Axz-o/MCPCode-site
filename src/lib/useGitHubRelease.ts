@@ -5,6 +5,7 @@ import { SITE_CONFIG } from "./site";
 
 interface GitHubAsset { name: string; browser_download_url: string; size: number }
 interface GitHubRelease { tag_name: string; html_url: string; draft: boolean; prerelease: boolean; assets: GitHubAsset[]; published_at: string | null }
+/** Normalized metadata for the latest downloadable MCP Code release. */
 export interface ReleaseInfo { downloadUrl: string; releaseUrl: string; tag: string | null; filename: string | null; sizeBytes: number | null; stars: number | null; isDirectAsset: boolean; accessRestricted: boolean; checked: boolean }
 
 const API = "https://api.github.com/repos/Axz-o/MCPCode";
