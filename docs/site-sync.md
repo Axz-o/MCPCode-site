@@ -798,3 +798,4 @@
 - [gold-b5-150] docs: site sync batch 5 #150
 - [gold-b6-1] docs: site sync batch 6 #1
 - [gold-b6-2] docs: site sync batch 6 #2
+- [gold-b6-3] docs: site sync batch 6 #3
