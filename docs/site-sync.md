@@ -350,3 +350,4 @@
 - [gold-b3-2] docs: site sync batch 3 #2
 - [gold-b3-3] docs: site sync batch 3 #3
 - [gold-b3-4] docs: site sync batch 3 #4
+- [gold-b3-5] docs: site sync batch 3 #5
