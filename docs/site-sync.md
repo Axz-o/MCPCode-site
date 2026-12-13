@@ -47,3 +47,4 @@
 - [silver-35] docs: site sync checkpoint #35
 - [silver-36] docs: site sync checkpoint #36
 - [gold-b1-1] docs: site sync batch 1 #1
+- [gold-b1-2] docs: site sync batch 1 #2
