@@ -34,6 +34,7 @@ export const staggerContainer = (staggerChildren = 0.08, delayChildren = 0) => (
   },
 })
 
+/** Shared fade-and-slide-up reveal variant for section elements. */
 export const fadeUpVariant = {
   hidden: { opacity: 0, y: 20 },
   visible: {
