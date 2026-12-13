@@ -106,3 +106,9 @@ The workflow [`.github/workflows/collect-release-stats.yml`](.github/workflows/c
 ## License
 
 MIT
+
+## Running tests
+
+```bash
+node --test tests/*.test.mjs
+```
