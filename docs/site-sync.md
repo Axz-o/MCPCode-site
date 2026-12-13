@@ -279,3 +279,4 @@
 - [gold-b2-81] docs: site sync batch 2 #81
 - [gold-b2-82] docs: site sync batch 2 #82
 - [gold-b2-83] docs: site sync batch 2 #83
+- [gold-b2-84] docs: site sync batch 2 #84
