@@ -74,6 +74,7 @@ export function getAllGuides(): GuideMeta[] {
     .sort((a, b) => a.order - b.order || a.title.localeCompare(b.title));
 }
 
+/** Read and render a single guide by slug, or return null if missing. */
 export function getGuideBySlug(slug: string): GuideDoc | null {
   const filePath = path.join(CONTENT_ROOT, "guides", `${slug}.md`);
   if (!fs.existsSync(filePath)) return null;
