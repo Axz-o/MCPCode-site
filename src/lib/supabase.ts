@@ -28,6 +28,7 @@ export function getSupabaseClient(): SupabaseClient | null {
   return cachedClient;
 }
 
+/** Subset of JWT claims inspected for Supabase AAL2 / MFA checks. */
 export interface DecodedJwtClaims {
   sub?: string;
   aal?: string;
