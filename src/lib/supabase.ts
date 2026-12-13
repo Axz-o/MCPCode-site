@@ -50,6 +50,7 @@ export function decodeJwtClaims(accessToken: string | undefined): DecodedJwtClai
   }
 }
 
+/** Check whether decoded JWT AMR claims include the given auth method. */
 export function hasAuthMethod(claims: DecodedJwtClaims, method: string): boolean {
   return Array.isArray(claims.amr)
     ? claims.amr.some((entry) => entry?.method === method)
