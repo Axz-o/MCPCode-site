@@ -18,3 +18,9 @@ test("absoluteUrl joins siteUrl and normalized path", () => {
   assert.equal(absoluteUrl("news"), `${base}/news`);
   assert.equal(absoluteUrl("/news"), `${base}/news`);
 });
+
+test("SITE_CONFIG exposes valid repository and releases URLs", () => {
+  assert.equal(SITE_CONFIG.name, "MCP Code");
+  assert.match(SITE_CONFIG.repoUrl, /^https:\/\/github\.com\//);
+  assert.match(SITE_CONFIG.releasesUrl, /\/releases$/);
+});
